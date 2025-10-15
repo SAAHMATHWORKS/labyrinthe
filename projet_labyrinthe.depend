@@ -1,0 +1,36 @@
+# depslib dependency file v1.0
+1760489557 source:/home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/labyrinthe.c
+	"labyrinthe.h"
+	"pile.h"
+	"utilitaires.h"
+	<stdio.h>
+
+1760442032 /home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/labyrinthe.h
+
+1760441971 /home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/pile.h
+
+1760445757 /home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/utilitaires.h
+
+1760445685 source:/home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/labyrinthe_io.c
+	<stdio.h>
+	<string.h>
+	"labyrinthe.h"
+
+1760494688 source:/home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/main.c
+	<stdio.h>
+	"labyrinthe.h"
+	"labyrinthe_io.h"
+	"pile.h"
+
+1760445610 /home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/labyrinthe_io.h
+	"labyrinthe.h"
+
+1760445233 source:/home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/pile.c
+	"pile.h"
+	<stdio.h>
+
+1760447138 source:/home/thibaut-gaetan/Documents/Students/Ulrich Fogang Mba/projet_labyrinthe/utilitaires.c
+	"utilitaires.h"
+	<stdlib.h>
+	<time.h>
+

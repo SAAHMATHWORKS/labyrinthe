@@ -20,6 +20,7 @@ int main() {
                 menu_charger_labyrinthe(nom_fichier, 100);
                 if (charger_labyrinthe(nom_fichier, grille, entree, &hauteur, &largeur)) {
                     grille_chargee = 1;
+                    printf("[CHECK] entree = (%d,%d) hauteur=%d largeur=%d\n", entree[0], entree[1], hauteur, largeur);
                     printf("Labyrinthe chargé avec succès! (%dx%d)\n", hauteur, largeur);
                     printf("Entrée position: (%d, %d)\n", entree[0], entree[1]);
 
